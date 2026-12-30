@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>笹岡刃物製作所｜土佐のオーダーメイド和包丁</title>
+<meta name="description" content="高知県土佐市の笹岡刃物製作所は、全てオーダーメイドの土佐和包丁を手造りする工房です。在庫は持たず、本焼は製造に6か月・現在は予約制。海外発送にも対応。ご注文の相談は電話かメールでどうぞ。">
+<meta name="theme-color" content="#1a2127">
+<meta property="og:title" content="笹岡刃物製作所｜土佐のオーダーメイド和包丁">
+<meta property="og:description" content="土佐の包丁は、注文の日に始まる。全てオーダーメイド、在庫を持たない手造りの和包丁工房です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1577903175446-47897398ffcd?q=58&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%231a2127'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23dde2e4' font-family='serif'%3E笹%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho+B1:wght@800&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "笹岡刃物製作所",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "高知県",
+    "addressLocality": "土佐市",
+    "streetAddress": "家俊1271"
+  },
+  "telephone": "088-855-0140",
+  "email": "togisi@mub.biglobe.ne.jp"
+}
+</script>
+<style>
+/* 色・文字・余白の一元管理（鋼・研いだ刃・炭の火） */
+:root {
+  --color-base: #1a2127;
+  --color-paper: #fafbfb;
+  --color-tint: #dde2e4;
+  --color-accent: #a8321f;
+  --line-dark: rgba(26, 33, 39, .4);
+  --line-light: rgba(250, 251, 251, .4);
+  --font-heading: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --size-blade: min(88vw, 42svh);
+  --size-name: min(12.7vw, 60px);
+  --size-price: min(112px, 28vw);
+  --size-l: min(32px, 8vw);
+  --size-s: 24px;
+  --size-body: 16px;
+  --size-note: 12px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 96px;
+  --space-7: 120px;
+  --section: 96px;
+  --gutter: 20px;
+  --radius: 0;
+  --photo-tone: saturate(.9) contrast(1.04);
+}
+@media (min-width: 768px) {
+  :root { --size-blade: min(64vw, 44svh); --size-name: 12vw; --size-price: 144px; --size-l: 44px; --section: 120px; --gutter: 40px; }
+}
+@media (min-width: 1024px) {
+  :root { --size-blade: min(46vw, 88svh); --size-name: min(6.6vw, 14svh); --size-price: 176px; }
+}
+
+/* 基本 */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-base); font: 400 var(--size-body)/1.8 var(--font-body); overflow-wrap: anywhere; }
+h1, h2, h3, p, dl, dd, ol { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 400; line-height: 1.4; letter-spacing: .08em; }
+h3 { font-size: var(--size-s); }
+p { text-wrap: pretty; }
+img, iframe { display: block; border: 0; }
+img { width: 100%; height: auto; object-fit: cover; filter: var(--photo-tone); background: #bfc5c8; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.container { width: 100%; max-width: 1100px; margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section-light { background: var(--color-paper); }
+.section-tint { background: var(--color-tint); }
+.section-dark { background: var(--color-base); color: var(--color-paper); }
+.phrase { display: inline-block; }
+.section-head { margin-bottom: var(--space-5); }
+.sublabel { font: 500 var(--size-note)/1.4 var(--font-body); letter-spacing: .32em; margin-bottom: var(--space-2); }
+.section-title { font-size: var(--size-l); }
+
+/* ボタン（りんごの色はここと固定バーだけに使う） */
+.actions { display: flex; flex-direction: column; gap: var(--space-2); }
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: var(--space-1) var(--space-3); border: 1px solid; border-radius: var(--radius); font-weight: 500; letter-spacing: .08em; text-decoration: none; white-space: nowrap; transition: background-color .2s, color .2s; }
+.button-primary { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.section-dark .button-primary:focus-visible, .hero .button-primary:focus-visible, .call-bar:focus-visible { outline-color: var(--color-paper); }
+.section-light .button-primary:focus-visible, .section-tint .button-primary:focus-visible { outline-color: var(--color-base); }
+.button-secondary { border-color: currentColor; }
+@media (hover: hover) {
+  .button-primary:hover { background: #842414; }
+  .button-secondary:hover { background: var(--color-paper); color: var(--color-base); }
+  .section-light .button-secondary:hover, .section-tint .button-secondary:hover { background: var(--color-base); color: var(--color-paper); }
+}
+
+/* ヘッダー */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--color-paper); padding-top: env(safe-area-inset-top); }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; min-height: 64px; max-width: none; }
+.header-name { font: 400 var(--size-body)/1.4 var(--font-heading); letter-spacing: .08em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ファーストビュー（炭火の前で「刃」の字が切れる） */
+.header-name { font-size: 18px; letter-spacing: .06em; }
+.site-header { color: var(--color-paper); }
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; background: var(--color-base); color: var(--color-paper); isolation: isolate; }
+.hero-photo { position: absolute; inset: 0 0 20%; overflow: hidden; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 48% 50%; transform-origin: 50% 70%; animation: slow-zoom 20s ease-out forwards; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26, 33, 39,.5), rgba(26, 33, 39,0) 30%), linear-gradient(0deg, rgb(26, 33, 39) 2%, rgba(26, 33, 39,.75) 20%, rgba(26, 33, 39,0) 46%); }
+@keyframes slow-zoom { to { transform: scale(1.06); } }
+.blade { position: absolute; z-index: 1; top: calc(56px + env(safe-area-inset-top)); left: 0; right: 0; height: 1.1em; font: 800 var(--size-blade)/1.1 var(--font-heading); }
+.blade span { position: absolute; inset: 0; text-align: center; }
+.blade-upper { clip-path: polygon(0 0, 100% 0, 100% 38%, 0 64%); transform: translate(.022em, -.018em); animation: cut-upper .5s cubic-bezier(.2, .9, .2, 1) 1.1s backwards; }
+.blade-lower { clip-path: polygon(0 64%, 100% 38%, 100% 100%, 0 100%); transform: translate(-.022em, .018em); animation: cut-lower .5s cubic-bezier(.2, .9, .2, 1) 1.1s backwards; }
+@keyframes cut-upper { from { transform: none; } }
+@keyframes cut-lower { from { transform: none; } }
+.hero-foot { position: absolute; z-index: 2; inset: auto 0 0; padding: 0 var(--gutter) calc(var(--space-3) + env(safe-area-inset-bottom)); }
+.hero-title { font: 800 var(--size-name)/1.2 var(--font-heading); letter-spacing: 0; white-space: nowrap; margin-bottom: var(--space-2); }
+.hero-catch { font: 800 min(24px, 6.4vw)/1.5 var(--font-heading); letter-spacing: .04em; }
+.hero-sub { margin-block: var(--space-1) var(--space-3); line-height: 1.7; }
+
+/* 選ばれる理由 */
+.reason-item { border-top: 1px solid var(--line-dark); padding-block: var(--space-3) var(--space-4); }
+.reason-item:last-child { border-bottom: 1px solid var(--line-dark); }
+.reason-number { font: 800 var(--size-body)/1.4 var(--font-heading); margin-bottom: var(--space-1); }
+.reason-item h3 { font-size: min(28px, 7.2vw); letter-spacing: .04em; margin-bottom: var(--space-2); }
+
+/* 工房の紹介（刃筋と同じ角度で写真を断つ） */
+.kobo { padding-top: 0; }
+.kobo-photo { margin: 0 0 var(--space-5); background: var(--color-paper); }
+.kobo-photo div { background: var(--color-base); clip-path: polygon(0 12vw, 100% 0, 100% 100%, 0 100%); }
+.kobo-photo img { display: block; width: 100%; height: 76svh; min-height: 420px; object-fit: cover; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12vw), 0 100%); }
+.photo-note { margin-top: var(--space-3); font-size: var(--size-note); }
+
+/* 注文の流れ */
+.order-photo { margin: 0 0 var(--space-5); }
+.order-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+.months { margin-top: var(--space-4); border-top: 1px solid var(--line-dark); padding-top: var(--space-3); }
+.months-title { font: 800 min(56px, 12vw)/1.3 var(--font-heading); letter-spacing: 0; white-space: nowrap; }
+.months ol { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin: var(--space-2) 0; padding: 0; }
+.months li { border-top: 8px solid var(--color-base); padding-top: var(--space-1); font-weight: 500; }
+
+/* 注文案内 */
+.guide-list { margin: 0 0 var(--space-4); border-bottom: 1px solid var(--line-light); }
+.guide-list div { border-top: 1px solid var(--line-light); padding-block: var(--space-3); }
+.guide-list dt { font-weight: 500; margin-bottom: var(--space-1); }
+.guide-list dd { margin: 0; }
+.guide-list strong { display: block; font: 800 min(30px, 7.4vw)/1.4 var(--font-heading); letter-spacing: .02em; }
+.guide .button-secondary { color: var(--color-paper); border-color: var(--color-paper); }
+
+/* 最終CTA */
+.closing { background: var(--color-tint); padding-block: var(--section); }
+.closing-title { font-size: min(44px, 7.4vw); line-height: 1.4; letter-spacing: 0; }
+.closing-text { margin-block: var(--space-3) var(--space-4); }
+.section-title { letter-spacing: .02em; }
+.site-footer .footer-name { font-size: 24px; letter-spacing: .04em; }
+
+/* アクセス */
+.access-grid { display: grid; gap: var(--space-4); }
+.access-info > div { padding-block: var(--space-2); border-top: 1px solid var(--line-dark); }
+.access-info > div:last-child { border-bottom: 1px solid var(--line-dark); }
+.access-info dt { font-weight: 500; }
+.access-info a, .footer-info a { display: inline-flex; align-items: center; min-height: 44px; }
+.map { width: 100%; height: 400px; background: #bfc5c8; border-radius: var(--radius); }
+
+/* よくある質問 */
+.faq-list { border-top: 1px solid var(--line-dark); }
+.faq-item { border-bottom: 1px solid var(--line-dark); }
+.faq-question { width: 100%; min-height: 72px; padding: var(--space-3) 0; border: 0; background: none; color: inherit; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); font: 500 16px/1.6 var(--font-body); letter-spacing: .02em; text-align: left; }
+.faq-mark { position: relative; flex: 0 0 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .2s; }
+.faq-question[aria-expanded="false"] .faq-mark::after { transform: rotate(90deg); }
+.faq-answer { padding: 0 var(--space-4) var(--space-3) 0; }
+.faq-answer[hidden] { display: none; }
+
+/* フッター */
+.site-footer { background: var(--color-base); color: var(--color-paper); padding-block: var(--space-5) var(--space-4); border-top: 1px solid var(--line-light); }
+.footer-name { font: 400 var(--size-s)/1.4 var(--font-heading); letter-spacing: .08em; margin-bottom: var(--space-2); }
+.footer-info { font-style: normal; }
+.footer-about { margin-top: var(--space-3); }
+.footer-credit { margin-top: var(--space-4); font-size: var(--size-note); }
+
+/* スマホの固定バー */
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; display: flex; align-items: center; justify-content: center; min-height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--color-accent); color: #fff; font-weight: 500; letter-spacing: .16em; text-decoration: none; transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.call-bar:focus-visible { outline-offset: -8px; }
+.call-bar.is-visible { transform: none; visibility: visible; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); background: var(--color-base); }
+}
+
+/* フェードイン（JavaScriptが動くときだけ） */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.js .fade.is-shown { opacity: 1; transform: none; }
+
+/* 背の低いスマホ */
+@media (max-width: 767px) and (max-height: 740px) {
+  .blade { top: 48px; }
+  .hero-foot { padding-bottom: var(--space-2); }
+  .hero-title { margin-bottom: var(--space-1); }
+  .hero-sub { margin-bottom: var(--space-2); }
+}
+
+/* タブレット以上 */
+@media (min-width: 768px) {
+  .call-bar { display: none; }
+  .actions { flex-direction: row; flex-wrap: wrap; }
+  .button { min-width: 304px; }
+  .site-header .container { min-height: 80px; }
+  .header-name { font-size: 20px; }
+  .blade { top: 72px; }
+  .hero-foot { padding-bottom: var(--space-4); }
+  .hero-catch { font-size: 32px; }
+  .reason-item { display: grid; grid-template-columns: 48px 1fr 1fr; gap: var(--space-3); align-items: baseline; padding-block: var(--space-4); }
+  .reason-item h3, .reason-number { margin: 0; }
+  .kobo-photo img { height: 96svh; }
+  .kobo-grid { display: grid; grid-template-columns: 7fr 5fr; gap: var(--space-5); align-items: end; }
+  .order-grid { display: grid; grid-template-columns: 5fr 6fr; gap: var(--space-5); align-items: center; }
+  .order-photo { margin: 0; }
+  .order-text .section-title { font-size: min(40px, 4vw); }
+  .order-text .section-head { margin-bottom: var(--space-3); }
+  .guide-list div { display: grid; grid-template-columns: 1fr 2fr; align-items: baseline; padding-block: var(--space-4); }
+  .guide-list dt { margin: 0; }
+  .map { height: 480px; }
+  .faq-question { font-size: 20px; }
+  .closing-title { font-size: min(52px, 6.6vw); }
+}
+@media (min-width: 1024px) {
+  .hero-photo { inset: 0; }
+  .hero-photo img { object-position: 50% 60%; }
+  .hero-photo::after { background: linear-gradient(90deg, rgba(26, 33, 39,.72), rgba(26, 33, 39,.2) 60%, rgba(26, 33, 39,0)), linear-gradient(0deg, rgba(26, 33, 39,.92), rgba(26, 33, 39,.5) 26%, rgba(26, 33, 39,0) 52%); }
+  .blade { top: 4svh; left: auto; right: 40px; width: 1em; }
+  .hero-foot { right: auto; width: calc(100% - var(--size-blade) - 40px); }
+  .hero-title { margin-bottom: var(--space-3); }
+  .hero-sub { margin-bottom: var(--space-4); }
+  .access-grid { grid-template-columns: 5fr 7fr; }
+  .faq .container { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-4); }
+  .faq .section-title { font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+
+.button-primary, a.call-bar { color: #fff; }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container">
+    <span class="header-name">笹岡刃物製作所</span>
+    <a class="header-call" href="tel:0888550140">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="top">
+    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1577903175446-47897398ffcd?q=58&amp;w=2000&amp;h=1250&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1577903175446-47897398ffcd?q=58&amp;w=800&amp;h=500&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1577903175446-47897398ffcd?q=58&amp;w=2000&amp;h=1250&amp;auto=format&amp;fit=crop 2000w" sizes="(min-width: 1024px) 100vw, 280vw" width="2000" height="1250" loading="eager" fetchpriority="high" alt="闇の中で赤く熾った炭と、舞い上がる火の粉" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=58&amp;w=2000&amp;h=1250&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.68&amp;fp-y=0.45&amp;fp-z=1.7'"></div>
+    <p class="blade" aria-hidden="true"><span class="blade-upper">刃</span><span class="blade-lower">刃</span></p>
+    <div class="hero-foot">
+      <h1 class="hero-title">笹岡刃物製作所</h1>
+      <p class="hero-catch"><span class="phrase">土佐の包丁は、</span><br><span class="phrase">注文の日に始まる。</span></p>
+      <p class="hero-sub"><span class="phrase">全てオーダーメイドの</span><span class="phrase">土佐和包丁。</span><br><span class="phrase">在庫は持たず、</span><span class="phrase">手造りです。</span></p>
+      <div class="actions">
+          <a class="button button-primary" href="tel:0888550140">電話で注文・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-light reason" id="reason">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">REASON</p>
+        <h2 class="section-title"><span class="phrase">棚に並ぶ包丁は、</span><span class="phrase">一本もない。</span></h2>
+      </div>
+      <div class="reason-list">
+        <article class="reason-item fade"><p class="reason-number">01</p><h3><span class="phrase">全て、</span><span class="phrase">オーダーメイド。</span></h3><p>在庫を持たず、手造りしています。どの一本も、注文した方のための和包丁です。</p></article>
+        <article class="reason-item fade"><p class="reason-number">02</p><h3><span class="phrase">本焼は、</span><span class="phrase">6か月をかける。</span></h3><p>本焼の製造には6か月を要します。現在は予約制でお受けしています。</p></article>
+        <article class="reason-item fade"><p class="reason-number">03</p><h3><span class="phrase">土佐から、</span><span class="phrase">海の向こうへも。</span></h3><p>海外発送に対応しています。国内の送料は無料です（北海道・沖縄を除く）。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工房の紹介 -->
+  <section class="section section-dark kobo" id="kobo">
+    <figure class="kobo-photo"><div><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=58&amp;w=1600&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.68&amp;fp-y=0.45&amp;fp-z=1.7" srcset="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=58&amp;w=800&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.68&amp;fp-y=0.45&amp;fp-z=1.7 800w, https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=58&amp;w=1600&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.68&amp;fp-y=0.45&amp;fp-z=1.7 1600w" sizes="100vw" width="1600" height="1600" loading="lazy" decoding="async" alt="暗がりの鋼から、橙色の火花が粒になって飛び散るところ" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1577903175446-47897398ffcd?q=58&amp;w=1600&amp;h=1600&amp;auto=format&amp;fit=crop'"></div></figure>
+    <div class="container kobo-grid">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">THE WORKSHOP</p>
+        <h2 class="section-title"><span class="phrase">土佐市家俊で、</span><span class="phrase">和包丁を手で造る。</span></h2>
+      </div>
+      <div class="fade">
+        <p><span class="phrase">笹岡刃物製作所は、</span><span class="phrase">土佐和包丁の工房です。</span><br><span class="phrase">造って売るところまで、</span><span class="phrase">この工房で行います。</span><br><span class="phrase">手造りなので、</span><span class="phrase">在庫は置いていません。</span><br><span class="phrase">一本ずつ、</span><span class="phrase">ご注文に合わせて造ります。</span></p>
+        <p class="photo-note">写真はイメージです。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 注文の流れ -->
+  <section class="section section-tint order" id="order">
+    <div class="container order-grid">
+      <figure class="order-photo fade"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=58&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5&amp;fp-z=1.15" srcset="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=58&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5&amp;fp-z=1.15 800w, https://images.unsplash.com/photo-1551218808-94e220e084d2?q=58&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5&amp;fp-z=1.15 1200w" sizes="(min-width: 768px) 42vw, 100vw" width="1200" height="1500" loading="lazy" decoding="async" alt="まな板の上で、包丁を握って青い野菜を刻む料理人の手元" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1577903175446-47897398ffcd?q=58&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop'"></figure>
+      <div class="order-text">
+        <div class="section-head fade">
+        <p class="sublabel" lang="en">ORDER</p>
+        <h2 class="section-title"><span class="phrase">まず、</span><span class="phrase">使いみちを</span><span class="phrase">聞かせてください。</span></h2>
+      </div>
+        <div class="fade">
+          <p><span class="phrase">注文は、電話かメールでの</span><span class="phrase">ご相談から始まります。</span><br><span class="phrase">全てオーダーメイドで、</span><span class="phrase">現在は予約制です。</span></p>
+          <div class="months">
+            <p class="months-title">本焼、6か月。</p>
+            <ol aria-hidden="true"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li></ol>
+            <p><span class="phrase">製造にかかる期間です。</span><span class="phrase">待つ時間も、注文のうち。</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 注文案内 -->
+  <section class="section section-dark guide" id="guide">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">GUIDE</p>
+        <h2 class="section-title"><span class="phrase">一本ごとに違うから、</span><span class="phrase">まずご相談を。</span></h2>
+      </div>
+      <dl class="guide-list fade">
+        <div><dt>価格</dt><dd><strong>お問い合わせください</strong></dd></div>
+        <div><dt>国内の送料</dt><dd><strong>無料</strong>北海道・沖縄を除きます。</dd></div>
+        <div><dt>海外への発送</dt><dd><strong>対応しています</strong>EMS・PayPalに対応しています。</dd></div>
+      </dl>
+      <div class="actions">
+          <a class="button button-primary" href="tel:0888550140">電話で注文・問い合わせる</a>
+          <a class="button button-secondary" href="mailto:togisi@mub.biglobe.ne.jp">メールで注文・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-tint access" id="access">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">ACCESS</p>
+        <h2 class="section-title"><span class="phrase">土佐市家俊、</span><span class="phrase">ここで造っています。</span></h2>
+      </div>
+      <div class="access-grid">
+        <dl class="access-info fade">
+          <div><dt>所在地</dt><dd>〒781-1134<br>高知県土佐市家俊1271</dd></div>
+          <div><dt>電話番号（FAX兼用）</dt><dd><a href="tel:0888550140">088-855-0140</a></dd></div>
+          <div><dt>メールアドレス</dt><dd><a href="mailto:togisi@mub.biglobe.ne.jp">togisi@mub.biglobe.ne.jp</a></dd></div>
+        </dl>
+        <iframe class="map" src="https://maps.google.com/maps?q=%E9%AB%98%E7%9F%A5%E7%9C%8C%E5%9C%9F%E4%BD%90%E5%B8%82%E5%AE%B6%E4%BF%8A1271+%E7%AC%B9%E5%B2%A1%E5%88%83%E7%89%A9%E8%A3%BD%E4%BD%9C%E6%89%80&amp;output=embed" title="笹岡刃物製作所（高知県土佐市家俊1271）の地図" width="640" height="480" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-light faq" id="faq">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">FAQ</p>
+        <h2 class="section-title"><span class="phrase">頼む前に、</span><span class="phrase">確かめたいこと。</span></h2>
+      </div>
+      <div class="faq-list fade">
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-1">価格はいくらですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>お問い合わせください。全てオーダーメイドのため、電話かメールで一本ごとにご相談をお受けします。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-2">納期はどれくらいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>本焼は、製造に6か月を要します。在庫を持たない手造りで、現在は予約制です。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-3">海外からも注文できますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>できます。海外発送に対応していて、EMSでの発送とPayPalに対応しています。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="closing" id="contact">
+    <div class="container fade">
+      <h2 class="closing-title"><span class="phrase">土佐の包丁は、</span><br><span class="phrase">注文の日に始まる。</span></h2>
+      <p class="closing-text"><span class="phrase">どんな一本が欲しいか、</span><span class="phrase">電話かメールで教えてください。</span></p>
+      <div class="actions">
+          <a class="button button-primary" href="tel:0888550140">電話で注文・問い合わせる</a>
+          <a class="button button-secondary" href="mailto:togisi@mub.biglobe.ne.jp">メールで注文・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">笹岡刃物製作所</p>
+    <address class="footer-info">
+      高知県土佐市家俊1271<br>
+      電話 <a href="tel:0888550140">088-855-0140</a><br>
+      メール <a href="mailto:togisi@mub.biglobe.ne.jp">togisi@mub.biglobe.ne.jp</a>
+    </address>
+    <p class="footer-about">このサイトは笹岡刃物製作所の紹介ページです。写真はイメージです。</p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホの固定バー -->
+<a class="call-bar" href="tel:0888550140">電話する</a>
+
+<script>
+(function () {
+  // アコーディオン（JavaScriptが動くときだけ閉じておく）
+  document.querySelectorAll('.faq-question').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function set(open) { button.setAttribute('aria-expanded', String(open)); answer.hidden = !open; }
+    set(false);
+    button.addEventListener('click', function () { set(button.getAttribute('aria-expanded') !== 'true'); });
+  });
+
+  var bar = document.querySelector('.call-bar');
+  var fades = document.querySelectorAll('.fade');
+  if (!('IntersectionObserver' in window)) {
+    fades.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.querySelector('.hero'));
+
+  // 同時に見えた要素を0.1秒ずつずらして表示する
+  var fader = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.transitionDelay = i * 0.1 + 's';
+      e.target.classList.add('is-shown');
+      fader.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  fades.forEach(function (el) { fader.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
